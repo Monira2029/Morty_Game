@@ -2,10 +2,8 @@
   "name": "game",
   "version": "1.0.0",
   "description": "",
-  "main": "classic_morty.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "main": "rickmorty.cjs",
+  "scripts": {},
   "keywords": [],
   "author": "",
   "license": "ISC",
