@@ -1,12 +1,9 @@
 {
-  "name": "game",
+  "name": "morty_game",
   "version": "1.0.0",
-  "description": "",
+  "description": "Provably fair Rick & Morty Game",
   "main": "rickmorty.cjs",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "type": "commonjs",
   "dependencies": {
     "ascii-table": "^0.0.9"
   }
